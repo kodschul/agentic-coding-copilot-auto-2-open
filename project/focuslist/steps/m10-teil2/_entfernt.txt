@@ -1,0 +1,6 @@
+# Dateien, die es ab diesem Stand nicht mehr gibt
+openspec/changes/add-user-management/.openspec.yaml
+openspec/changes/add-user-management/design.md
+openspec/changes/add-user-management/proposal.md
+openspec/changes/add-user-management/specs/user-management/spec.md
+openspec/changes/add-user-management/tasks.md

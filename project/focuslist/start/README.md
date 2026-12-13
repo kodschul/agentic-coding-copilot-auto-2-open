@@ -1,0 +1,42 @@
+# FocusList
+
+Web-App für Aufgaben: Flask 3, Jinja2-Templates, Tailwind CSS v4, Daten in `data/tasks.json`.
+
+## Start
+
+Einmalig im Projektordner:
+
+```bash
+python3 -m venv .venv                          # Windows: python -m venv .venv
+source .venv/bin/activate                      # Windows: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+npm install
+npm run build:css
+```
+
+Danach jedes Mal:
+
+```bash
+flask --app focuslist run --debug
+```
+
+Adresse: <http://127.0.0.1:5000>. Port belegt (macOS: AirPlay)? `--port 5001` anhängen.
+
+## Test
+
+```bash
+python -m pytest
+```
+
+## CSS
+
+`npm run build:css` baut `static/app.css` einmal, `npm run css` baut bei jeder Änderung neu (eigenes Terminal).
+
+## Ordner
+
+| Pfad | Inhalt |
+| --- | --- |
+| `focuslist/` | App: Routen, Speichern, Templates |
+| `data/tasks.json` | Aufgaben |
+| `static/src/input.css` | Tailwind-Eingabe |
+| `tests/` | Tests |

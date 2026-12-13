@@ -1,0 +1,4 @@
+# Paketliste einer älteren FocusList, nur zum Prüfen mit pip-audit (nicht installieren)
+flask==3.0.0
+werkzeug==3.0.1
+python-dotenv==1.2.1

@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+static/app.css
+.env
+!.env.example
+.DS_Store
+*.class
+cross-language/lib/
+backups/
+data/viele.json
+data/users.json

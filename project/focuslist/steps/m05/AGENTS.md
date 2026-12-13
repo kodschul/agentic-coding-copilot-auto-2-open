@@ -1,0 +1,37 @@
+# FocusList – Regeln für Agenten
+
+Web-App für Aufgaben mit Priorität.
+
+## Stack
+
+Python 3.12+, Flask 3, Jinja2, Tailwind CSS v4, Daten in `data/tasks.json`, Tests mit pytest.
+
+## Schichten
+
+- `focuslist/__init__.py`: nur `create_app()`, Konfiguration, Blueprints registrieren
+- `focuslist/routes.py`: Controller für Webseiten. Eingabe lesen, Service aufrufen, Antwort liefern
+- `focuslist/api.py`: Controller für die JSON-API, Vertrag in `docs/api.md`
+- `focuslist/tasks.py`: Service. Fachlogik und Regeln
+- `focuslist/store.py`: Repository. Nur hier wird die JSON-Datei gelesen und geschrieben
+
+Aufrufe gehen immer in dieser Richtung: Controller → Service → Repository.
+
+## Befehle
+
+- Start: `flask --app focuslist run --debug`
+- Tests: `python -m pytest` (vor jeder Übergabe, alle grün)
+- CSS: `npm run build:css` nach neuen Tailwind-Klassen
+
+## Konventionen
+
+- Neue ID immer über `tasks.next_id()`, nie `len(tasks) + 1`.
+- Nach einem POST-Formular immer Redirect mit `url_for`, Hinweise mit `flash()`.
+- Unbekannte ID: 404. Regelverstoß in der API: 400 mit `{"errors": [...]}`.
+- Jede neue Route bekommt Tests: Normalfall und Fehlerfall.
+- Oberfläche auf Deutsch, Code und Bezeichner auf Englisch.
+
+## Verbote
+
+- Keine neuen Pakete ohne Rückfrage.
+- Keine Passwörter oder Schlüssel im Code, `.env` nicht lesen.
+- `data/tasks.json` nicht in Tests verändern.

@@ -1,0 +1,18 @@
+schema: spec-driven
+
+context: |
+  FocusList ist eine Web-App für Aufgaben.
+  Stack: Python, Flask 3, Jinja2, Tailwind CSS, JSON-Dateien in data/, Tests mit pytest.
+  Schichten und Regeln stehen in AGENTS.md. UI-Texte Deutsch, Code Englisch.
+  Umsetzung mit dem Agenten feature-lead (startet tester und reviewer).
+
+rules:
+  proposal:
+    - Auf Deutsch, höchstens eine Seite.
+  specs:
+    - Jede Anforderung enthält SHALL und mindestens ein Szenario mit WHEN und THEN.
+  design:
+    - Keine neuen Pakete.
+  tasks:
+    - Aufgaben in zwei Teile gliedern, die einzeln lauffähig sind.
+    - Letzte Aufgabe jedes Teils sind Tests (tester), Review (reviewer) und grünes Gate.

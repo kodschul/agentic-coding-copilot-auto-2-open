@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "agentStop": [
+      {
+        "type": "command",
+        "bash": "LÜCKE: checks.py starten, Muster siehe guard.json",
+        "powershell": "LÜCKE: checks.py starten, Muster siehe guard.json",
+        "timeoutSec": 60
+      }
+    ]
+  }
+}
